@@ -4,6 +4,8 @@
 
 A Windows UI for ComfyUI setup and maintenance.
 
+**Status:** IN_DEVELOPMENT · **Latest release:** [v1.2.0](https://github.com/zhirai-tech/comfyui-windows-installer/releases/tag/v1.2.0)
+
 ## Screenshots
 ![Installer welcome](screenshots/welcome.png)
 ![Environment detection](screenshots/env-detect.png)
@@ -14,6 +16,17 @@ A Windows UI for ComfyUI setup and maintenance.
 - Python and PyTorch installation
 - Model and node configuration
 - Repair and version management
+
+## Download
+
+Get the Windows x64 executable from [GitHub Releases](https://github.com/zhirai-tech/comfyui-windows-installer/releases).
+
+The installer does not include ComfyUI itself. It sets up or repairs a local ComfyUI environment; installation behavior depends on the target machine and external download sources.
+
+## Requirements
+- Windows 10/11 x64
+- Internet access for Python/PyTorch and dependency downloads
+- Free disk space for ComfyUI and models
 
 ## Development
 ```bash

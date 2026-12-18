@@ -19,6 +19,10 @@
 
 `IN_DEVELOPMENT` — 仓库包含前端源码与 PowerShell 安装脚本，Release 提供可执行分发。
 
+## 下载
+
+从 [GitHub Releases](https://github.com/zhirai-tech/comfyui-windows-installer/releases) 获取 Windows x64 可执行文件，最新为 [v1.2.0](https://github.com/zhirai-tech/comfyui-windows-installer/releases/tag/v1.2.0)。
+
 ## 技术栈
 
 - React 18 + TypeScript + Vite
