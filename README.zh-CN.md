@@ -1,70 +1,85 @@
-[English](README.md) | [简体中文](README.zh-CN.md) | [个人网站](https://zhirai.cloud)
-
----
-
 # ComfyUI Windows 安装器
 
-## Screenshots / 截图
+ComfyUI 的 Windows 安装与修复界面，管环境、Python、PyTorch 和模型。
 
-![Installer welcome](screenshots/welcome.png)
-![Environment detection](screenshots/env-detect.png)
-![Models and nodes](screenshots/models-nodes.png)
+<p>
+  <a href="https://zhirai.cloud/#work/comfyui-windows-installer"><img src="https://img.shields.io/badge/project-zhirai.cloud-0b7285" alt="project"></a>
+  <a href="https://github.com/zhirai-tech/comfyui-windows-installer/releases"><img src="https://img.shields.io/badge/version-v1.2.0-2f9e44" alt="version"></a>
+  <img src="https://img.shields.io/badge/license-MIT-868e96" alt="license">
+  <img src="https://img.shields.io/badge/access-free-1971c2" alt="access">
+</p>
 
-*ComfyUI installer welcome, environment detection and model/node configuration screens. / ComfyUI 安装助手欢迎页、环境检测和模型/节点配置页。*
+> 项目主页：https://zhirai.cloud/#work/comfyui-windows-installer · [更新记录](https://github.com/zhirai-tech/comfyui-windows-installer/releases) · [English](README.md)
 
+ComfyUI 最烦的是环境：Python 版本、PyTorch 的 CUDA 版本、模型放哪、节点怎么配。这个工具把这些收进一个 Windows 界面。
 
-面向 Windows 的 ComfyUI 安装与配置界面：环境检测、Python/PyTorch 安装、模型与节点配置、修复和版本管理。
+它不打包 ComfyUI 本体，只负责把本机环境搭好、修好。
 
-## 项目状态
+![ComfyUI Windows 安装器](screenshots/welcome.png)
 
-`IN_DEVELOPMENT` — 仓库包含前端源码与 PowerShell 安装脚本，Release 提供可执行分发。
+## 功能特性
 
-## 下载
+- 环境检测
+- Python 与 PyTorch 安装
+- 模型与节点配置
+- 修复与版本管理
 
-从 [GitHub Releases](https://github.com/zhirai-tech/comfyui-windows-installer/releases) 获取 Windows x64 可执行文件，最新为 [v1.2.0](https://github.com/zhirai-tech/comfyui-windows-installer/releases/tag/v1.2.0)。
+## 环境要求
 
-## 技术栈
+| 项 | 要求 |
+| --- | --- |
+| 支持平台 | Windows x64 |
+| 技术栈 | Tauri / React / Python |
+| 系统 | Windows 10 / 11 x64 |
+| 网络 | 需要联网下载 Python、PyTorch 和依赖 |
+| 磁盘 | 给 ComfyUI 和模型留够空间 |
 
-- React 18 + TypeScript + Vite
-- Tailwind CSS
-- PowerShell 安装/修复脚本
-- Tauri/安装器分发（以 Release 实际产物为准）
+## 安装
 
-## 本地开发
+1. **下载可执行文件** — 从 GitHub Releases 拿 Windows x64 版本，双击运行。
 
-```bash
-npm install
-npm run dev
-```
+2. **按向导走** — 先跑环境检测，再装 Python / PyTorch，最后配模型和节点。
 
-构建：
+3. **从源码跑（开发者）**
 
-```bash
-npm run build
-```
+   ```bash
+   npm install
+   npm run dev
+   ```
 
-## 目录
+## 使用
 
-- `src/`：React UI。
-- `scripts/`：环境安装、Python/PyTorch、修复脚本。
-- `config/versions.json`：版本配置。
-- `public/`：图标与静态资源。
+- 不想自己编译：直接下 [发布包](https://github.com/zhirai-tech/comfyui-windows-installer/releases/download/v1.2.0/comfyui-installer-v1.2.0-windows-x64.exe)
+- 运行环境：Windows x64
 
-## 限制
+## 常见问题
 
-- 仅面向 Windows。
-- 实际安装行为依赖目标机器环境和外部下载源。
-- 本项目不包含 ComfyUI 本体。
+**Q：这个安装包自带 ComfyUI 吗？**
 
----
+不带。它只搭建或修复本地 ComfyUI 环境，实际安装过程取决于目标机器和外部下载源。
 
-## 作者与联系方式
+**Q：能离线装吗？**
 
-**ZHIRAI · 智睿科技 · 独立开发者**
+不行，Python、PyTorch 和依赖都要联网下载。
 
-- 个人网站：[zhirai.cloud](https://zhirai.cloud)
-- GitHub：[github.com/zhirai-tech](https://github.com/zhirai-tech)
-- 技术支持：[xtang3125@gmail.com](mailto:xtang3125@gmail.com)
-- 商务合作：[zhirai@zhirai.cloud](mailto:zhirai@zhirai.cloud)
-- 品牌口号：*Build Ideas Into Reality / 把想法变成现实*
-- 版权：© 2026 智睿科技 保留所有权利。
+## 更新记录
+
+| 版本 | 日期 | 内容 |
+| --- | --- | --- |
+| `v1.2.0` | 2026-12-16 | 环境检测加入 PyTorch CUDA 版本匹配 |
+| `v1.1.2` | 2026-11-26 | 修复 Python 3.10 被误判为冲突 |
+
+完整记录见 [Releases](https://github.com/zhirai-tech/comfyui-windows-installer/releases)。
+
+## 已知问题
+
+- 不自带 ComfyUI 本体
+- 必须联网下载 Python / PyTorch 与依赖
+
+## 许可
+
+MIT — see [LICENSE](LICENSE).
+
+## 作者与联系
+
+智睿工作室（ZHIRAI Studio）· <https://zhirai.cloud> · [全部作品](https://zhirai.cloud/#works)
