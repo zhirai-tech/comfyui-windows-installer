@@ -156,8 +156,11 @@
     "Python"
   ],
   "media": {
-    "cover": "screenshots/welcome.png",
-    "screenshots": []
+    "cover": "screenshots/install.png",
+    "screenshots": [
+      "screenshots/install.png",
+      "screenshots/workflow-market.png"
+    ]
   },
   "links": {
     "repo": "https://github.com/zhirai-tech/comfyui-windows-installer",
