@@ -15,7 +15,7 @@ ComfyUI 最烦的是环境：Python 版本、PyTorch 的 CUDA 版本、模型放
 
 它不打包 ComfyUI 本体，只负责把本机环境搭好、修好。
 
-![ComfyUI Windows 安装器](screenshots/welcome.png)
+![ComfyUI Windows 安装器](screenshots/install.png)
 
 ## 功能特性
 
@@ -83,3 +83,7 @@ MIT — see [LICENSE](LICENSE).
 ## 作者与联系
 
 智睿工作室（ZHIRAI Studio）· <https://zhirai.cloud> · [全部作品](https://zhirai.cloud/#works)
+
+## 更多文档
+
+- [STANDARD.md](STANDARD.md)
