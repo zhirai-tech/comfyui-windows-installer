@@ -1,0 +1,155 @@
+{
+  "schema": "zhirai.work/1",
+  "slug": "comfyui-windows-installer",
+  "order": 5,
+  "name": {
+    "zh": "ComfyUI Windows 安装器",
+    "en": "ComfyUI Windows Installer"
+  },
+  "category": {
+    "zh": "安装包",
+    "en": "Installer"
+  },
+  "version": "1.2.0",
+  "status": "maintained",
+  "license": "MIT",
+  "tagline": {
+    "zh": "ComfyUI 的 Windows 安装与修复界面，管环境、Python、PyTorch 和模型。",
+    "en": "Windows install and repair UI for ComfyUI: environments, Python, PyTorch and models."
+  },
+  "intro": {
+    "zh": [
+      "ComfyUI 最烦的是环境：Python 版本、PyTorch 的 CUDA 版本、模型放哪、节点怎么配。这个工具把这些收进一个 Windows 界面。",
+      "它不打包 ComfyUI 本体，只负责把本机环境搭好、修好。"
+    ],
+    "en": [
+      "ComfyUI pain is the environment: Python version, PyTorch CUDA build, where models live, how nodes are configured. This tool puts all of that into one Windows UI.",
+      "It does not bundle ComfyUI itself; it only sets up and repairs the local environment."
+    ]
+  },
+  "features": {
+    "zh": [
+      "环境检测",
+      "Python 与 PyTorch 安装",
+      "模型与节点配置",
+      "修复与版本管理"
+    ],
+    "en": [
+      "Environment detection",
+      "Python and PyTorch installation",
+      "Model and node configuration",
+      "Repair and version management"
+    ]
+  },
+  "requirements": {
+    "zh": [
+      [
+        "系统",
+        "Windows 10 / 11 x64"
+      ],
+      [
+        "网络",
+        "需要联网下载 Python、PyTorch 和依赖"
+      ],
+      [
+        "磁盘",
+        "给 ComfyUI 和模型留够空间"
+      ]
+    ],
+    "en": [
+      [
+        "System",
+        "Windows 10 / 11 x64"
+      ],
+      [
+        "Network",
+        "Required to download Python, PyTorch and dependencies"
+      ],
+      [
+        "Disk",
+        "Enough space for ComfyUI and models"
+      ]
+    ]
+  },
+  "install": {
+    "zh": [
+      {
+        "t": "下载可执行文件",
+        "d": "从 GitHub Releases 拿 Windows x64 版本，双击运行。"
+      },
+      {
+        "t": "按向导走",
+        "d": "先跑环境检测，再装 Python / PyTorch，最后配模型和节点。"
+      },
+      {
+        "t": "从源码跑（开发者）",
+        "cmd": "npm install\nnpm run dev"
+      }
+    ],
+    "en": [
+      {
+        "t": "Download the executable",
+        "d": "Grab the Windows x64 build from GitHub Releases and run it."
+      },
+      {
+        "t": "Follow the wizard",
+        "d": "Run environment detection, install Python / PyTorch, then configure models and nodes."
+      },
+      {
+        "t": "Run from source (developers)",
+        "cmd": "npm install\nnpm run dev"
+      }
+    ]
+  },
+  "faq": {
+    "zh": [
+      {
+        "q": "这个安装包自带 ComfyUI 吗？",
+        "a": "不带。它只搭建或修复本地 ComfyUI 环境，实际安装过程取决于目标机器和外部下载源。"
+      },
+      {
+        "q": "能离线装吗？",
+        "a": "不行，Python、PyTorch 和依赖都要联网下载。"
+      }
+    ],
+    "en": [
+      {
+        "q": "Does it include ComfyUI?",
+        "a": "No. It only builds or repairs the local environment; the actual install depends on the target machine and external download sources."
+      },
+      {
+        "q": "Can it install offline?",
+        "a": "No, Python, PyTorch and dependencies are downloaded."
+      }
+    ]
+  },
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "version": "v1.2.0",
+      "title": "环境检测加入 PyTorch CUDA 版本匹配",
+      "items": [
+        "装之前先比对显卡驱动与 CUDA 版本",
+        "不匹配时给出可选版本，而不是直接失败"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "version": "v1.1.2",
+      "title": "修复 Python 3.10 被误判为冲突",
+      "items": [
+        "只在版本区间外提示，不再拦安装"
+      ]
+    }
+  ],
+  "media": {
+    "cover": "screenshots/welcome.png",
+    "screenshots": []
+  },
+  "links": {
+    "repo": "https://github.com/zhirai-tech/comfyui-windows-installer",
+    "site": "https://zhirai.cloud/#work/comfyui-windows-installer",
+    "releases": "https://github.com/zhirai-tech/comfyui-windows-installer/releases"
+  },
+  "updatedAt": "2026-12-16"
+}
