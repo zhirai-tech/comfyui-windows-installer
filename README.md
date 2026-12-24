@@ -15,7 +15,7 @@ ComfyUI pain is the environment: Python version, PyTorch CUDA build, where model
 
 It does not bundle ComfyUI itself; it only sets up and repairs the local environment.
 
-![ComfyUI Windows Installer](screenshots/welcome.png)
+![ComfyUI Windows Installer](screenshots/install.png)
 
 ## Features
 
@@ -83,3 +83,7 @@ MIT — see [LICENSE](LICENSE).
 ## Author & Contact
 
 ZHIRAI Studio · <https://zhirai.cloud> · [All works](https://zhirai.cloud/#works)
+
+## More documentation
+
+- [STANDARD.md](STANDARD.md)
