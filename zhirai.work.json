@@ -12,6 +12,7 @@
   },
   "version": "1.2.0",
   "status": "maintained",
+  "access": "free",
   "license": "MIT",
   "tagline": {
     "zh": "ComfyUI 的 Windows 安装与修复界面，管环境、Python、PyTorch 和模型。",
@@ -123,6 +124,10 @@
       }
     ]
   },
+  "knownIssues": [
+    "不自带 ComfyUI 本体",
+    "必须联网下载 Python / PyTorch 与依赖"
+  ],
   "updates": [
     {
       "date": "2026-12-16",
@@ -142,6 +147,14 @@
       ]
     }
   ],
+  "platforms": [
+    "Windows x64"
+  ],
+  "stack": [
+    "Tauri",
+    "React",
+    "Python"
+  ],
   "media": {
     "cover": "screenshots/welcome.png",
     "screenshots": []
@@ -149,7 +162,8 @@
   "links": {
     "repo": "https://github.com/zhirai-tech/comfyui-windows-installer",
     "site": "https://zhirai.cloud/#work/comfyui-windows-installer",
-    "releases": "https://github.com/zhirai-tech/comfyui-windows-installer/releases"
+    "releases": "https://github.com/zhirai-tech/comfyui-windows-installer/releases",
+    "download": "https://github.com/zhirai-tech/comfyui-windows-installer/releases/download/v1.2.0/comfyui-installer-v1.2.0-windows-x64.exe"
   },
   "updatedAt": "2026-12-16"
 }
